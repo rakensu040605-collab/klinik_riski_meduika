@@ -1,2 +1,2 @@
-# klinik_riski_meduika
+# klinik_riski_medika
 database medical records
